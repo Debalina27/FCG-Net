@@ -1,0 +1,7 @@
+val_ap_foldA,0.03702870302536169
+val_ap_foldB,0.03832510322271655
+val_ap_all,0.03910107645272951
+epochs,"298,287,291"
+fusion_leaves,31
+fusion_minus_hybrid_ap,"{'diff': -0.0007, 'lo': -0.0034, 'hi': 0.0027}"
+fusion_minus_graphsage_ap,"{'diff': 0.0174, 'lo': 0.0133, 'hi': 0.0218}"

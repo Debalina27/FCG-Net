@@ -1,0 +1,8 @@
+equal_budget_frs,"leaves=15, trees=1000"
+chosen_learner,XGBoost
+weights_A,"{'credit': 0.1, 'safe': 0.9}"
+weights_B,"{'credit': 0.1, 'safe': 0.9}"
+val_ap_HistGB (equal budget),0.3653
+val_ap_LightGBM,0.3657
+val_ap_XGBoost,0.3657
+val_ap_CatBoost,0.3647

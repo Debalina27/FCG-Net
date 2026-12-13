@@ -1,0 +1,5 @@
+score,group,n,bad_rate,roc_auc,ap,bad_rate_top10,f1
+FRS: own features,all,183840,0.0127,0.7224,0.0273,0.0311,0.0553
+FRS: + network features,all,183840,0.0127,0.8084,0.0477,0.0529,0.0954
+FRS: + SIGN graph features (hybrid),all,183840,0.0127,0.8248,0.0606,0.0562,0.1118
+GNN baseline: SIGN-MLP,all,183840,0.0127,0.7546,0.0338,0.0381,0.0699

@@ -1,0 +1,25 @@
+frs_features,auc,ap,dataset,label
+no trust,0.6703,0.3302,alpha,future
+observed trust,0.7642,0.4366,alpha,future
+completed trust,0.7618,0.4677,alpha,future
+observed + completed trust,0.7561,0.4796,alpha,future
+baseline FG REV2,0.5888,0.3585,alpha,future
+completed trust + FG REV2,0.7397,0.4548,alpha,future
+no trust,0.7816,0.687,alpha,rev2
+observed trust,0.8862,0.8616,alpha,rev2
+completed trust,0.8979,0.8829,alpha,rev2
+observed + completed trust,0.8877,0.8702,alpha,rev2
+baseline FG REV2,0.875,0.842,alpha,rev2
+completed trust + FG REV2,0.915,0.8951,alpha,rev2
+no trust,0.656,0.4235,otc,future
+observed trust,0.739,0.5339,otc,future
+completed trust,0.6996,0.5081,otc,future
+observed + completed trust,0.7288,0.5146,otc,future
+baseline FG REV2,0.7544,0.5341,otc,future
+completed trust + FG REV2,0.7226,0.5397,otc,future
+no trust,0.8411,0.7819,otc,rev2
+observed trust,0.9636,0.9647,otc,rev2
+completed trust,0.9655,0.9721,otc,rev2
+observed + completed trust,0.9666,0.971,otc,rev2
+baseline FG REV2,0.9821,0.9777,otc,rev2
+completed trust + FG REV2,0.9712,0.9756,otc,rev2

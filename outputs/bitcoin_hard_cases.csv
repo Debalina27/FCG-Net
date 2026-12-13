@@ -1,0 +1,49 @@
+score,users,fraud,auc,ap,dataset,label
+GTS only,353,26,0.6367,0.2927,alpha,future
+ATS only,353,26,0.5305,0.0856,alpha,future
+Baseline: FG fairness,353,26,0.6147,0.1343,alpha,future
+Baseline: FG goodness,353,26,0.5619,0.3003,alpha,future
+Baseline: REV2 fairness,353,26,0.543,0.0825,alpha,future
+Baseline: REV2 goodness,353,26,0.5507,0.2892,alpha,future
+Baseline: GBM on FG + REV2 scores,353,26,0.5098,0.181,alpha,future
+FRS: no trust,353,26,0.6109,0.1736,alpha,future
+FRS: observed trust,353,26,0.719,0.2486,alpha,future
+FRS: completed trust,353,26,0.7163,0.3023,alpha,future
+FRS: observed + completed trust,353,26,0.7094,0.3183,alpha,future
+FRS: completed trust + FG REV2,353,26,0.6902,0.3103,alpha,future
+GTS only,148,36,0.7946,0.706,alpha,rev2
+ATS only,148,36,0.6527,0.4129,alpha,rev2
+Baseline: FG fairness,148,36,0.4714,0.3241,alpha,rev2
+Baseline: FG goodness,148,36,0.8481,0.7465,alpha,rev2
+Baseline: REV2 fairness,148,36,0.6231,0.3642,alpha,rev2
+Baseline: REV2 goodness,148,36,0.8597,0.7532,alpha,rev2
+Baseline: GBM on FG + REV2 scores,148,36,0.7969,0.6388,alpha,rev2
+FRS: no trust,148,36,0.7059,0.5297,alpha,rev2
+FRS: observed trust,148,36,0.8135,0.68,alpha,rev2
+FRS: completed trust,148,36,0.8328,0.7306,alpha,rev2
+FRS: observed + completed trust,148,36,0.8162,0.7016,alpha,rev2
+FRS: completed trust + FG REV2,148,36,0.8606,0.7528,alpha,rev2
+GTS only,473,37,0.5973,0.1934,otc,future
+ATS only,473,37,0.5249,0.0837,otc,future
+Baseline: FG fairness,473,37,0.5952,0.1687,otc,future
+Baseline: FG goodness,473,37,0.5822,0.1981,otc,future
+Baseline: REV2 fairness,473,37,0.5669,0.0966,otc,future
+Baseline: REV2 goodness,473,37,0.5769,0.2016,otc,future
+Baseline: GBM on FG + REV2 scores,473,37,0.65,0.2378,otc,future
+FRS: no trust,473,37,0.5544,0.1545,otc,future
+FRS: observed trust,473,37,0.6293,0.2721,otc,future
+FRS: completed trust,473,37,0.5769,0.2361,otc,future
+FRS: observed + completed trust,473,37,0.6152,0.2244,otc,future
+FRS: completed trust + FG REV2,473,37,0.6049,0.2545,otc,future
+GTS only,158,27,0.9437,0.8937,otc,rev2
+ATS only,158,27,0.6374,0.2529,otc,rev2
+Baseline: FG fairness,158,27,0.5662,0.3679,otc,rev2
+Baseline: FG goodness,158,27,0.9615,0.9203,otc,rev2
+Baseline: REV2 fairness,158,27,0.658,0.2664,otc,rev2
+Baseline: REV2 goodness,158,27,0.9548,0.9176,otc,rev2
+Baseline: GBM on FG + REV2 scores,158,27,0.9522,0.887,otc,rev2
+FRS: no trust,158,27,0.7012,0.4375,otc,rev2
+FRS: observed trust,158,27,0.9042,0.8359,otc,rev2
+FRS: completed trust,158,27,0.9087,0.8851,otc,rev2
+FRS: observed + completed trust,158,27,0.9121,0.8711,otc,rev2
+FRS: completed trust + FG REV2,158,27,0.9231,0.8958,otc,rev2

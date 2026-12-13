@@ -1,0 +1,4 @@
+dataset,shrink,val_cold_n,test_cold_n,test_share_cold,rmse_diff,ci_lo,ci_hi,test_neg_rate_cold,seconds
+Bitcoin Alpha,1.0,1584,1959,0.54,-0.0001,-0.0001,0.0,0.124,1
+Bitcoin OTC,1.0,2395,2428,0.455,-0.001,-0.0015,-0.0004,0.174,1
+Wiki-RfA,0.9,19296,22786,0.927,0.001,-0.0013,0.0033,0.224,3

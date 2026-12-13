@@ -1,0 +1,41 @@
+model,group,n,rmse,mae,neg_auc,neg_ap,dataset
+Trust Completion,all,3628,0.1665,0.0967,0.5929,0.2447,alpha
+Trust Completion blended (alpha sparse/warm=1.0/1.0),all,3628,0.1665,0.0967,0.5929,0.2447,alpha
+Bias prior only,all,3628,0.1662,0.0963,0.6332,0.2636,alpha
+User mean,all,3628,0.1703,0.0989,0.5107,0.201,alpha
+Training mean,all,3628,0.1691,0.0973,0.5,0.1533,alpha
+Trust Completion,target with 1-4 training ratings,438,0.125,0.0718,,,alpha
+Trust Completion blended (alpha sparse/warm=1.0/1.0),target with 1-4 training ratings,438,0.125,0.0718,,,alpha
+Bias prior only,target with 1-4 training ratings,438,0.1269,0.0726,,,alpha
+User mean,target with 1-4 training ratings,438,0.1439,0.0811,,,alpha
+Training mean,target with 1-4 training ratings,438,0.1282,0.0737,,,alpha
+Trust Completion,target with 5+ training ratings,1231,0.1847,0.114,,,alpha
+Trust Completion blended (alpha sparse/warm=1.0/1.0),target with 5+ training ratings,1231,0.1847,0.114,,,alpha
+Bias prior only,target with 5+ training ratings,1231,0.1832,0.1125,,,alpha
+User mean,target with 5+ training ratings,1231,0.189,0.1169,,,alpha
+Training mean,target with 5+ training ratings,1231,0.19,0.1149,,,alpha
+Trust Completion,target with no training rating,1959,0.1626,0.0914,,,alpha
+Trust Completion blended (alpha sparse/warm=1.0/1.0),target with no training rating,1959,0.1626,0.0914,,,alpha
+Bias prior only,target with no training rating,1959,0.1626,0.0914,,,alpha
+User mean,target with no training rating,1959,0.1631,0.0916,,,alpha
+Training mean,target with no training rating,1959,0.1631,0.0916,,,alpha
+Trust Completion,all,5339,0.1746,0.1045,0.661,0.2951,otc
+Trust Completion blended (alpha sparse/warm=1.0/0.9),all,5339,0.1745,0.1043,0.6619,0.2962,otc
+Bias prior only,all,5339,0.174,0.1036,0.6655,0.2991,otc
+User mean,all,5339,0.1788,0.1008,0.5686,0.2235,otc
+Training mean,all,5339,0.1785,0.098,0.5,0.1414,otc
+Trust Completion,target with 1-4 training ratings,668,0.1304,0.0826,,,otc
+Trust Completion blended (alpha sparse/warm=1.0/0.9),target with 1-4 training ratings,668,0.1304,0.0826,,,otc
+Bias prior only,target with 1-4 training ratings,668,0.1293,0.0813,,,otc
+User mean,target with 1-4 training ratings,668,0.1472,0.0813,,,otc
+Training mean,target with 1-4 training ratings,668,0.1251,0.0651,,,otc
+Trust Completion,target with 5+ training ratings,2243,0.1693,0.1059,,,otc
+Trust Completion blended (alpha sparse/warm=1.0/0.9),target with 5+ training ratings,2243,0.169,0.1054,,,otc
+Bias prior only,target with 5+ training ratings,2243,0.1682,0.1043,,,otc
+User mean,target with 5+ training ratings,2243,0.1677,0.0997,,,otc
+Training mean,target with 5+ training ratings,2243,0.1722,0.0978,,,otc
+Trust Completion,target with no training rating,2428,0.1894,0.1092,,,otc
+Trust Completion blended (alpha sparse/warm=1.0/0.9),target with no training rating,2428,0.1894,0.1092,,,otc
+Bias prior only,target with no training rating,2428,0.1894,0.1092,,,otc
+User mean,target with no training rating,2428,0.1959,0.1072,,,otc
+Training mean,target with no training rating,2428,0.1959,0.1072,,,otc

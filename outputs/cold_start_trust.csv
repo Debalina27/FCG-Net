@@ -1,0 +1,28 @@
+dataset,group,n,targets,model,rmse,neg_auc,neg_ap
+Bitcoin Alpha,all cold,1959,546,Inductive (ours),0.1626,0.6316,0.1808
+Bitcoin Alpha,all cold,1959,546,Bias prior,0.1626,0.6295,0.1803
+Bitcoin Alpha,all cold,1959,546,Training mean,0.1631,0.5,0.124
+Bitcoin Alpha,"cold, gave ratings",17,4,Inductive (ours),0.0848,,
+Bitcoin Alpha,"cold, gave ratings",17,4,Bias prior,0.0845,,
+Bitcoin Alpha,"cold, gave ratings",17,4,Training mean,0.0756,,
+Bitcoin Alpha,"cold, fully new",1942,542,Inductive (ours),0.1631,0.6298,0.1817
+Bitcoin Alpha,"cold, fully new",1942,542,Bias prior,0.1631,0.6298,0.1817
+Bitcoin Alpha,"cold, fully new",1942,542,Training mean,0.1637,0.5,0.1251
+Bitcoin OTC,all cold,2428,850,Inductive (ours),0.1884,0.659,0.2791
+Bitcoin OTC,all cold,2428,850,Bias prior,0.1894,0.6572,0.2775
+Bitcoin OTC,all cold,2428,850,Training mean,0.1959,0.5,0.1738
+Bitcoin OTC,"cold, gave ratings",15,3,Inductive (ours),0.1481,0.8571,0.3333
+Bitcoin OTC,"cold, gave ratings",15,3,Bias prior,0.1569,0.5714,0.1429
+Bitcoin OTC,"cold, gave ratings",15,3,Training mean,0.1561,0.5,0.0667
+Bitcoin OTC,"cold, fully new",2413,847,Inductive (ours),0.1886,0.658,0.2796
+Bitcoin OTC,"cold, fully new",2413,847,Bias prior,0.1896,0.658,0.2796
+Bitcoin OTC,"cold, fully new",2413,847,Training mean,0.1961,0.5,0.1745
+Wiki-RfA,all cold,22786,344,Inductive (ours),0.4145,0.5675,0.2741
+Wiki-RfA,all cold,22786,344,Bias prior,0.4136,0.5822,0.2774
+Wiki-RfA,all cold,22786,344,Training mean,0.4168,0.5,0.2236
+Wiki-RfA,"cold, gave ratings",3197,36,Inductive (ours),0.412,0.4942,0.2385
+Wiki-RfA,"cold, gave ratings",3197,36,Bias prior,0.4083,0.5895,0.2726
+Wiki-RfA,"cold, gave ratings",3197,36,Training mean,0.4114,0.5,0.2158
+Wiki-RfA,"cold, fully new",19589,308,Inductive (ours),0.4149,0.581,0.2783
+Wiki-RfA,"cold, fully new",19589,308,Bias prior,0.4144,0.581,0.2783
+Wiki-RfA,"cold, fully new",19589,308,Training mean,0.4177,0.5,0.2248
