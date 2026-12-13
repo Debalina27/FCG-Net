@@ -1,0 +1,9 @@
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.DS_Store
+# datasets keep their own licences: download them as described in data/README.txt
+data/FCG-Net_Real_Datasets/
+data/*.gz
+data/*.npz
+data/*.zip
